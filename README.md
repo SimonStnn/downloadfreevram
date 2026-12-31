@@ -42,7 +42,7 @@ Every joke comes with the real reason, so you might even learn something.
 
 From your own RAM. Ryzen AI chips with RDNA 3.5 graphics share memory between the processor and the graphics. By default, Linux lets the graphics use about half of it. AMD's own tool, `amd-ttm`, can raise that limit, and the site writes the command for you.
 
-The site always leaves 8 GB for the rest of your system, and it shows the command to undo the change. The commands follow [AMD's guide](https://rocm.docs.amd.com/en/develop/how-to/system-optimization/strixhalo.html), but we haven't tested them on every computer. Read them before you run them.
+The site always leaves 8 GB for the rest of your system, and it shows the command to undo the change. The commands follow [AMD's guide](https://rocm.docs.amd.com/en/develop/how-to/system-optimization/strixhalo.html), but we haven't tested them ourselves yet. Read them before you run them.
 
 </details>
 
