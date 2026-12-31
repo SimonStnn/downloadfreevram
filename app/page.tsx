@@ -29,6 +29,9 @@ export default function Home() {
         <p>
           This is a parody, inspired by <a href="https://download-free-ram.com/" rel="noopener">download-free-ram.com</a> by Eduard Ilin. Not affiliated with that site, or with AMD, NVIDIA, Intel, Apple or Microsoft. <a href="https://github.com/SimonStnn/downloadfreevram" rel="noopener">Source on GitHub</a>
         </p>
+        <p>
+          Made by Simon Stijnen and contributors. Code under the <a href="https://github.com/SimonStnn/downloadfreevram/blob/main/LICENSE" rel="noopener">MIT License</a>.
+        </p>
         <div className="fingers" aria-hidden="true" />
       </footer>
     </>
